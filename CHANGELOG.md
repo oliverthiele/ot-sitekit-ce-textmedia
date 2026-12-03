@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.1] — 2026-12-03
+
 ### Changed
 
 - Remove `ext_emconf.php`: TYPO3 14.2+ reads the extension metadata from
