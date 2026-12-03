@@ -70,10 +70,10 @@
         <f:case value="50-text-50-media">
             <f:variable name="gridColumns" value="{xs:12,md:6}"/>
 
-            <f:comment> <!-- <![CDATA[
+            <f:comment><!--
              <f:variable name="numColumns" value="{xs:1,md:2}"/>
                 gridColumns: gridColumns,
-            ]]>	--> </f:comment>
+            --></f:comment>
             <div class="row{f:if(condition: settings.otSitekitCeTextmedia.verticalAlign, then: ' align-items-center')}">
                 <div class="col-md-6 order-md-last">
                     <f:render section="Media" arguments="{_all}" />
