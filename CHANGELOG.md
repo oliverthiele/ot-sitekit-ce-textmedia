@@ -115,3 +115,15 @@ Maintenance release — no functional changes.
 - IRRE button integration via `ot-irrebuttons`
 - Bootstrap 5 templates
 - TYPO3 v13 SiteSet
+
+[Unreleased]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v3.0.1...HEAD
+[3.0.1]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v3.0.0...v3.0.1
+[3.0.0]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v2.0.1...v3.0.0
+[2.0.1]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v2.0.0...v2.0.1
+[2.0.0]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v1.3.0...v2.0.0
+[1.3.0]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v1.2.0...v1.3.0
+[1.2.0]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v1.1.2...v1.2.0
+[1.1.2]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v1.1.1...v1.1.2
+[1.1.1]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/releases/tag/v1.0.0
