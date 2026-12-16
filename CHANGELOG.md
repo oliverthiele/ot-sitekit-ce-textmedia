@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.2] — 2026-12-16
+
+### Changed
+
+- Allow ot-sitekit-base 2.0: the element uses none of the parts that
+  changed in 2.0, so the constraint is `^1.0 || ^2.0` now
+
 ## [3.0.1] — 2026-12-03
 
 ### Changed
@@ -116,7 +123,8 @@ Maintenance release — no functional changes.
 - Bootstrap 5 templates
 - TYPO3 v13 SiteSet
 
-[Unreleased]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v3.0.1...HEAD
+[Unreleased]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v3.0.2...HEAD
+[3.0.2]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v3.0.1...v3.0.2
 [3.0.1]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v2.0.1...v3.0.0
 [2.0.1]: https://github.com/oliverthiele/ot-sitekit-ce-textmedia/compare/v2.0.0...v2.0.1

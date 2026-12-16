@@ -17,7 +17,7 @@
 	"require": {
 		"php": ">=8.4",
 		"typo3/cms-core": "^14.3",
-		"oliverthiele/ot-sitekit-base": "^1.0",
+		"oliverthiele/ot-sitekit-base": "^1.0 || ^2.0",
 		"oliverthiele/ot-ceheader": "^3.0",
 		"oliverthiele/ot-irrebuttons": "^5.0"
 	},
@@ -34,7 +34,7 @@
 	"extra": {
 		"typo3/cms": {
 			"extension-key": "ot_sitekitcetextmedia",
-			"version": "3.0.1",
+			"version": "3.0.2",
 			"Package": {
 				"providesPackages": {}
 			}
